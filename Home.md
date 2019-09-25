@@ -1,4 +1,4 @@
-Welcome to the Tetris wiki!
+#Game "Tetris"
 
 For create game Tetris used library **OpenGL**
 
